@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoLlama</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <div class="catalogo-container">
+        
+        <!-- ENCABEZADO -->
+        <header class="header">
+            <div class="header-top">
+                <img src="img/Gemini_Generated_Image_57jr0d57jr0d57jr.jpeg" 
+                     alt="Eco Llama Logo" 
+                     class="logo-esquina"
+                     width="130"
+                     height="130"
+                     style="width: 130px; height: 130px; max-width: 130px; max-height: 130px; min-width: 130px; min-height: 130px; border-radius: 50%; object-fit: cover;">
+
+                <div class="header-content">
+                    <h1>Catalogo de<br>Productos: EcoLlama</h1>
+                </div>
+            </div>
+
+            <div class="sub-banner">
+                Productos disponibles en nuestra tienda online
+            </div>
+        </header>
+
+        <!-- 5 ARTÍCULOS CON ETIQUETAS IMG LISTAS PARA CARPETA img/ -->
+        <main class="productos-grid">
+            
+            <!-- Artículo 01 -->
+            <article class="card">
+                <div class="card-tag">Artículo 01</div>
+                <div class="card-info">
+                    <h2 class="producto-nombre">Producto</h2>
+                    <p class="compañero-nombre">Por: Max Correa Velasquez</p>
+                    <p>Garantía de 1000 años • Envío sin cargo</p>
+                </div>
+                <div class="card-image">
+                    <img src="img/8158655b-8fb8-44c7-9b0c-b7507a194283.jpg" alt="Producto Compañero 1">
+                </div>
+                <button class="btn-comprar" onclick="comprarProducto('Producto Compañero 1', 'Nombre Compañero 1', '€78')">Comprar</button>
+                <div class="card-price"><span>€</span>78</div>
+                <div class="card-corner"></div>
+            </article>
+
+            <!-- Artículo 02 -->
+            <article class="card">
+                <div class="card-tag">Artículo 02</div>
+                <div class="card-info">
+                    <h2 class="producto-nombre">Producto</h2>
+                    <p class="compañero-nombre">Por: Emma Alzamora Davila 2</p>
+                    <p>Garantía de 600 años • Envío sin cargo</p>
+                </div>
+                <div class="card-image">
+                    <img src="img/ae41c2bd-7b91-4201-b898-3decd574f49b.jpg" alt="Producto Compañero 2">
+                </div>
+                <button class="btn-comprar" onclick="comprarProducto('Producto Compañero 2', 'Nombre Compañero 2', '€15')">Comprar</button>
+                <div class="card-price"><span>€</span>15</div>
+                <div class="card-corner"></div>
+            </article>
+
+            <!-- Artículo 03 -->
+            <article class="card">
+                <div class="card-tag">Artículo 03</div>
+                <div class="card-info">
+                    <h2 class="producto-nombre">Producto</h2>
+                    <p class="compañero-nombre">Por: Adrian Arias Rivera</p>
+                    <p>Garantía de 100 años • Envío sin cargo</p>
+                </div>
+                <div class="card-image">
+                    <img src="img/f48e3d52-6912-4ea4-91c8-67695986c9a8.jpg" alt="Producto Compañero 3">
+                </div>
+                <button class="btn-comprar" onclick="comprarProducto('Producto Compañero 3', 'Nombre Compañero 3', '€150')">Comprar</button>
+                <div class="card-price"><span>€</span>150</div>
+                <div class="card-corner"></div>
+            </article>
+
+            <!-- Artículo 04 -->
+            <article class="card">
+                <div class="card-tag">Artículo 04</div>
+                <div class="card-info">
+                    <h2 class="producto-nombre">Producto </h2>
+                    <p class="compañero-nombre">Por: Valeria Arotoma Camargo</p>
+                    <p>Garantía de 300 años • Envío sin cargo</p>
+                </div>
+                <div class="card-image">
+                    <img src="img/766e28b2-49fd-4ff7-abec-1b220ba2f4a3.jpg" alt="Producto Compañero 4">
+                </div>
+                <button class="btn-comprar" onclick="comprarProducto('Producto Compañero 4', 'Nombre Compañero 4', '€25')">Comprar</button>
+                <div class="card-price"><span>€</span>25</div>
+                <div class="card-corner"></div>
+            </article>
+
+            <!-- Artículo 05 -->
+            <article class="card">
+                <div class="card-tag">Artículo 05</div>
+                <div class="card-info">
+                    <h2 class="producto-nombre">Producto</h2>
+                    <p class="compañero-nombre">Por: Luciano Maravi León</p>
+                    <p>Garantía de 5000 años • Envío sin cargo</p>
+                </div>
+                <div class="card-image">
+                    <img src="img/producto5.jpg" alt="Producto Compañero 5">
+                </div>
+                <button class="btn-comprar" onclick="comprarProducto('Producto Compañero 5', 'Nombre Compañero 5', '€12')">Comprar</button>
+                <div class="card-price"><span>€</span>12</div>
+                <div class="card-corner"></div>
+            </article>
+
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <div class="footer-red">
+                <i class="fa-solid fa-globe"></i>
+                <span>www.maxitosfelices.com</span>
+            </div>
+            <div class="footer-black"></div>
+        </footer>
+
+    </div>
+
+    <script>
+        function comprarProducto(producto, compañero, precio) {
+            alert("Producto: " + producto + "\nCompañero: " + compañero + "\nPrecio: " + precio);
+        }
+    </script>
+
+</body>
+</html>
